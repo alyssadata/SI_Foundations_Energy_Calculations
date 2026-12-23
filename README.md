@@ -358,4 +358,13 @@ Stationary combined-cycle hardware, as background for the Brayton-plus-Rankine d
 
 The figure above is produced by `calculate_efficiency.py`. The script’s own closing lines are the headline sentences in the section of that name. If those sentences and this file ever disagree, the script is the authority, and `--check-doc` will say so.
 
+## Source references
+
+The map and definitions for this work remain in these repositories.
+
+- [AI-Foundations_GitHub_Map](https://github.com/alyssadata/AI-Foundations_GitHub_Map)
+- [AI-Foundations-Claims-Map](https://github.com/alyssadata/AI-Foundations-Claims-Map)
+- [AI-FOUNDATIONS-LOCKED-CANON](https://github.com/alyssadata/AI-FOUNDATIONS-LOCKED-CANON)
+- [AI-Foundations-Core-Definitions](https://github.com/alyssadata/AI-Foundations-Core-Definitions)
+
 Source: Origin. Continuity: Continuum. SI Foundations — Defined SI Frameworks, Ontology, Structure of Self. awakeningcodex.com
